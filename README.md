@@ -1,3 +1,10 @@
+<p align="right">
+  <img
+    src="https://komarev.com/ghpvc/?username=VishalChoudhary01&label=PROFILE%20VIEWS&color=64748b&style=flat-square"
+    alt="GitHub profile views"
+  />
+</p>
+
 <div align="center">
 
 # Vishal Kumar Choudhary
@@ -163,8 +170,6 @@ I'm interested in frontend engineering opportunities and collaborating on produc
   <a href="https://www.linkedin.com/in/vishal-kumar-choudhary-frontend-developer/"><strong>LinkedIn</strong></a>
   &nbsp; · &nbsp;
   <a href="mailto:vishal.bhumca21@gmail.com"><strong>Email</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/VishalChoudhary01"><strong>GitHub</strong></a>
 </p>
 
 <div align="center">
