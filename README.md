@@ -1,435 +1,172 @@
-<div align="right" style="display: inline-block;">
-  <img src="https://komarev.com/ghpvc/?username=vishal-kumar-choudhary&color=03724d&label=👨‍💻+VISITORS+TODAY" 
-       alt="Profile Views" 
-       style="height: 25px; transform: scale(1.2); transform-origin: right;" />
-</div>
 <div align="center">
 
 # Vishal Kumar Choudhary
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&center=true&vCenter=true&multiline=false&width=800&height=80&lines=UX%2FUI+Developer+%F0%9F%8E%A8;Master+of+Figma+to+Code+%F0%9F%8E%AF;Motion+%26+Animation+Specialist+%E2%9C%A8;Pixel-Perfect+Craftsman+%F0%9F%92%8E;React+Ecosystem+Expert+%E2%9A%9B%EF%B8%8F&color=0fc5f5&gradient=6366F1,8B5CF6,A78BFA,EC4899,F59E0B">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&center=true&vCenter=true&multiline=false&width=800&height=80&lines=UX%2FUI+Developer+%F0%9F%8E%A8;Master+of+Figma+to+Code+%F0%9F%8E%AF;Motion+%26+Animation+Specialist+%E2%9C%A8;Pixel-Perfect+Craftsman+%F0%9F%92%8E;React+Ecosystem+Expert+%E2%9A%9B%EF%B8%8F&color=A78BFA&gradient=6366F1,8B5CF6,A78BFA,EC4899,F59E0B" alt="Typing Animation with Gradient" />
-</picture>
+**Frontend Developer · React.js · Next.js · UI Engineering**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Frontend_Developer-React_Ecosystem-6366F1?style=for-the-badge&labelColor=1e293b&color=09a6cf" alt="Frontend Developer"/>
-  <img src="https://img.shields.io/badge/Based_in-Patna,_India-10b981?style=for-the-badge&labelColor=1e293b&color=05a24a" alt="Location"/>
-  <img src="https://img.shields.io/badge/Open_to-Opportunities-f59e0b?style=for-the-badge&labelColor=1e293b&color=0679a5" alt="Status"/>
-</p>
+I build thoughtful, responsive web experiences by bringing together clean frontend code, precise design implementation, and purposeful motion.
 
-### 💫 Crafting Immersive Digital Experiences
-
-*I transform design visions into performant, pixel-perfect web applications with a focus on smooth animations, clean architecture, and delightful user experiences.*
-
-<br/>
-
-<!-- Animated Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br/>
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://vishal-kumar-choudhary-frontend-developer.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" alt="Portfolio" height="40"/>
+<p>
+  <a href="https://vishal-kumar-choudhary-frontend-developer.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/vishal-kumar-choudhary-frontend-developer/" target="_blank">
-    <img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn" height="40"/>
+  <a href="https://www.linkedin.com/in/vishal-kumar-choudhary-frontend-developer/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/📧_vishal.bhumca21@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e293b" alt="Email" height="40"/>
-</p>
-
-<br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<br/><br/>
-
-</div>
-
-## 🎯 About Me
-
-```typescript
-const vishal = {
-    role: "Frontend Developer",
-    specialization: ["React", "Next.js", "Motion UI", "Figma to Code"],
-    passions: ["UI/UX Excellence", "Performance Optimization", "Smooth Animations"],
-    currentFocus: "Building scalable, production-ready applications",
-    mindset: "Details make perfection, and perfection is not a detail",
-    philosophy: {
-        code: "Clean, modular, and maintainable",
-        design: "Pixel-perfect with purposeful motion",
-        ux: "Intuitive, accessible, and delightful"
-    }
-};
-```
-
-<div align="center">
-
-### 🌟 What I Bring to the Table
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-#### 🎨 Design to Code
-Transforming Figma designs into **pixel-perfect** React components with meticulous attention to detail
-
-</td>
-<td align="center" width="33%">
-
-#### ⚡ Performance First
-Building **blazing-fast** applications with optimized rendering and smart code-splitting
-
-</td>
-<td align="center" width="33%">
-
-#### ✨ Motion Mastery
-Creating **smooth, purposeful animations** that enhance UX without compromising performance
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-
-### Core Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react" alt="React" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=typescript" alt="TypeScript" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="48" height="48"/>
-</p>
-
-### Styling & Animation
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=sass" alt="Sass" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=framer" alt="Framer Motion" width="48" height="48"/>
-</p>
-
-### State Management & Data
-
-<p>
-  <img src="https://skillicons.dev/icons?i=redux" alt="Redux" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white&style=flat" alt="TanStack Query" height="48"/>
-</p>
-
-### Tools & Workflow
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postman" alt="Postman" width="48" height="48"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" width="48" height="48"/>
-</p>
-
-</div>
-
-<br/>
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-<br/>
-
-## 💼 Professional Journey
-
-<div align="center">
-
-<table>
-<tr>
-<th width="30%">Role</th>
-<th width="35%">Company</th>
-<th width="20%">Duration</th>
-<th width="15%">Type</th>
-</tr>
-<tr>
-<td><b>Associate Software Developer</b></td>
-<td>Tetr College of Business</td>
-<td>Feb 2026 – May 2026</td>
-<td><img src="https://img.shields.io/badge/Full Time-6366F1?style=flat-square&labelColor=1e293b" alt="Intern"/></td>
-</tr>
-
-<tr>
-<td><b>Frontend Developer</b></td>
-<td>BI Hub Solution</td>
-<td>Aug 2025 – Oct 2025</td>
-<td><img src="https://img.shields.io/badge/Full Time-6266F1?style=flat-square&labelColor=10293b" alt="Full Time"/></td>
-</tr>
-
-<tr>
-<td><b>Software Developer</b></td>
-<td>Cling Multi Solution Pvt. Ltd.</td>
-<td>Sept 2024 – Dec 2024</td>
-<td><img src="https://img.shields.io/badge/Intern-6366F1?style=flat-square&labelColor=1e093b" alt="Full Time"/></td>
-</tr>
-
-<tr>
-<td><b>Web Developer</b></td>
-<td>Cloudly Scripts Pvt. Ltd.</td>
-<td>May 2024 – June 2024</td>
-<td><img src="https://img.shields.io/badge/Contract-10b981?style=flat-square&labelColor=1e293b" alt="Contract"/></td>
-</tr>
-
-</table>
-
-### 🎯 Key Contributions Across Roles
-
-<p align="left">
-<b>✓</b> Built production-ready React applications with focus on performance and scalability<br/>
-<b>✓</b> Transformed complex Figma designs into responsive, animated UI components<br/>
-<b>✓</b> Implemented state management solutions using Redux Toolkit and TanStack Query<br/>
-<b>✓</b> Optimized application performance achieving 90+ Lighthouse scores<br/>
-<b>✓</b> Collaborated with design and backend teams in agile environments
-</p>
-
-</div>
-
-<br/>
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-<br/>
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-### 🪙 Crypto Tracker
-*Real-time cryptocurrency price tracking with persistent favorites*
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Recharts-8884D8?style=flat&logo=chart.js&logoColor=white" />
-
-**Key Features:**
-
-📊 Live price updates with WebSocket integration  
-⭐ Persistent user favorites using localStorage  
-📈 Interactive charts with Recharts  
-🔍 Optimized search with debouncing  
-🎨 Smooth animations with Framer Motion
-
-<p>
-  <a href="https://crypto-tracker-live-link.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Live_Demo-016c49?style=for-the-badge&logoColor=1b25ce&labelColor=1e293b" height="36" alt="Live Demo"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/vishal-kumar-choudhary/crypto-tracker" target="_blank">
-    <img src="https://img.shields.io/badge/💻_Source_Code-036a75?style=for-the-badge&logo=github&logoColor=white&labelColor=1e293b" height="36" alt="GitHub"/>
-  </a>
-</p>
-
----
-
-### 🏍️ Trailor Ride
-*Premium motorcycle marketplace with stunning animations*
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
-
-**Key Features:**
-
-🎨 Pixel-perfect Figma to code conversion  
-✨ Advanced scroll-based animations  
-🚀 Server-side rendering for optimal SEO  
-📱 Fully responsive across all devices  
-⚡ Optimized performance with Next.js Image
-
-<p>
-  <a href="https://trailor-ride-live.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Live_Demo-016c49?style=for-the-badge&logoColor=white&labelColor=1e293b" height="36" alt="Live Demo"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/vishal-kumar-choudhary/trailor-ride" target="_blank">
-    <img src="https://img.shields.io/badge/💻_Source_Code-036a75?style=for-the-badge&logo=github&logoColor=white&labelColor=1e293b" height="36" alt="GitHub"/>
-  </a>
-</p>
-
----
-
-### 🌿 Amrutam
-*Elegant wellness platform with smooth transitions*
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Motion-FF0080?style=flat&logo=framer&logoColor=white" />
-
-**Key Features:**
-
-📱 Mobile-first responsive design  
-🎭 Smooth page transitions  
-🏗️ Clean component architecture  
-♿ Accessibility-focused development  
-🎨 Custom animations and micro-interactions
-
-<p>
-  <a href="https://amrutam-live.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Live_Demo-016c49?style=for-the-badge&logoColor=white&labelColor=1e293b" height="36" alt="Live Demo"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/vishal-kumar-choudhary/amrutam" target="_blank">
-    <img src="https://img.shields.io/badge/💻_Source_Code-036a75?style=for-the-badge&logo=github&logoColor=white&labelColor=1e293b" height="36" alt="GitHub"/>
-  </a>
-</p>
-
-</div>
-
-<br/>
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-<br/>
-
-## 🎓 Education
-
-<div align="center">
-
-<table>
-<tr>
-<th width="15%">Degree</th>
-<th width="35%">Institution</th>
-<th width="20%">Duration</th>
-<th width="30%">Specialization</th>
-</tr>
-
-<tr>
-<td><img src="https://img.shields.io/badge/MCA-6366F1?style=flat-square&labelColor=1e293b" alt="MCA"/></td>
-<td><b>Banaras Hindu University</b></td>
-<td>2021 – 2023</td>
-<td>Master of Computer Applications</td>
-</tr>
-
-<tr>
-<td><img src="https://img.shields.io/badge/BCA-10b981?style=flat-square&labelColor=1e293b" alt="BCA"/></td>
-<td><b>Anugrah Narayan College</b></td>
-<td>2017 – 2020</td>
-<td>Bachelor of Computer Applications</td>
-</tr>
-
-</table>
-
-### 📜 Certifications
-
-<p>
-  <img src="https://img.shields.io/badge/Full_Stack_Web_Developer-312a01?style=for-the-badge&logo=google&logoColor=white&labelColor=0f0f0a" height="36" alt="Certification"/>
-</p>
-
-</div>
-
-<br/>
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-<br/>
-
-## 💭 Developer Philosophy
-
-<div align="center">
-
-```javascript
-while (alive) {
-    eat();
-    sleep();
-    code();
-    repeat();
-}
-
-// "Code is like humor. When you have to explain it, it's bad." – Cory House
-```
-
-### ⚡ Core Principles
-
-<table>
-<tr>
-<td align="center">🎨<br/><b>UI Polish</b><br/><i>Details matter</i></td>
-<td align="center">⚙️<br/><b>Clean Code</b><br/><i>Readable & maintainable</i></td>
-<td align="center">🚀<br/><b>Performance</b><br/><i>Fast by default</i></td>
-<td align="center">♿<br/><b>Accessibility</b><br/><i>Inclusive design</i></td>
-<td align="center">✨<br/><b>Motion Design</b><br/><i>Purposeful animations</i></td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-<div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-<br/>
-
-## 📬 Let's Build Something Amazing
-
-<div align="center">
-
-I'm always excited to collaborate on innovative projects, discuss frontend architecture, or share knowledge about React and motion design.
-
-<br/>
-
-<p>
   <a href="mailto:vishal.bhumca21@gmail.com">
-    <img src="https://img.shields.io/badge/📧_Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e293b" height="40" alt="Email"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/vishal-kumar-choudhary-frontend-developer/" target="_blank">
-    <img src="https://img.shields.io/badge/💼_Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e293b" height="40" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://vishal-kumar-choudhary-frontend-developer.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_View_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1e293b" height="40" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/EMAIL-Get%20in%20touch-BB4B42?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
   </a>
 </p>
 
-<br/>
+**Patna, Bihar, India** · Open to Frontend Developer opportunities
 
-### 📍 Location: Patna, Bihar, India
+</div>
 
+---
 
-<br/>
+## About
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&animation=twinkling" width="100%"/>
+I'm a frontend developer with **10+ months of professional experience** building responsive, production-ready web interfaces with React.js, Next.js, and modern UI tools.
 
-<br/>
+I enjoy translating Figma designs into accurate, accessible interfaces and turning them into reusable components with carefully considered interactions. My work combines design implementation, API integration, state management, and performance-aware development.
 
+I care about the details that make a product feel complete: consistent layouts, clear interaction states, responsive behavior, accessible components, and motion that supports the experience rather than distracting from it.
 
-<h3>⭐ If my work resonates with you, let's connect!</h3>
+## What I focus on
 
-<i>"Great design is invisible. Great UX is unforgettable. Great code makes both possible."</i>
+- **UI engineering** — reusable React components, responsive layouts, and maintainable frontend architecture.
+- **Design to code** — translating Figma screens into polished interfaces with attention to spacing, typography, and visual detail.
+- **Motion and interaction** — using Motion and Framer Motion for purposeful transitions and micro-interactions.
+- **Frontend quality** — REST API integration, accessibility, and Core Web Vitals.
 
+## Technology
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=javascript,react,nextjs,tailwind,redux,framer,vite,html,css,figma,git,github" alt="JavaScript, React, Next.js, Tailwind CSS, Redux, Framer Motion, Vite, HTML, CSS, Figma, Git and GitHub" />
+</p>
+
+| Area | Technologies |
+|---|---|
+| **Languages** | JavaScript (ES6+), HTML5, CSS3 |
+| **Frontend** | React.js, Next.js (App Router), Astro, React Router |
+| **Styling** | Tailwind CSS, CSS Modules, Styled Components |
+| **State & data** | Redux Toolkit, React Query, REST APIs |
+| **Motion & quality** | Motion, Framer Motion, Responsive Design, WCAG Accessibility, Core Web Vitals |
+| **Tools** | Git, GitHub, Figma, Vite, Webpack, npm, VS Code, Vercel, Netlify |
+
+---
+
+## Selected work
+
+A selection of frontend products, developer tools, and interactive experiences I've worked on.
+
+### 01 · ClassFuse
+
+A developer utility for formatting complete React component source. It supports JSX/TSX-aware formatting and Tailwind class cleanup, including utility ordering and optional duplicate/conflict removal.
+
+**Stack:** Next.js · React · JavaScript · Tailwind CSS v4 · Motion · Prettier · Babel · tailwind-merge
+
+[**Live demo ↗**](https://class-fuse.vercel.app/) · [Source code](https://github.com/VishalChoudhary01/classFuse)
+
+### 02 · Spendwise
+
+A responsive shopping-list application for planning spending, comparing retailer prices, and tracking purchase progress. The interface uses Redux Toolkit for application state and motion-based interactions.
+
+**Stack:** Next.js · React · Redux Toolkit · Tailwind CSS · Motion · Lenis
+
+[**Live demo ↗**](https://spendwise-shop.vercel.app/)
+
+### 03 · System Canvas
+
+A design-token workspace for editing light and dark semantic colors with live previews and viewport simulation. It includes WCAG contrast checks, JSON import/export, and CSS-variable and Tailwind CSS v4 theme output.
+
+**Stack:** React 19 · Vite · Redux Toolkit · Tailwind CSS v4 · React Router
+
+[**Live demo ↗**](https://system-canvas-colors.vercel.app/)
+
+### 04 · Trailor Ride
+
+A responsive digital showroom for a motorcycle brand, combining product presentation, brand storytelling, and lead-generation experiences in an animation-led interface.
+
+**Stack:** Next.js · React · TypeScript · Tailwind CSS v4 · Motion · Lenis
+
+[**Live demo ↗**](https://trailor-ride.vercel.app/) · [Source code](https://github.com/VishalChoudhary01/Trailor_Ride)
+
+### 05 · DEVLOP.ME
+
+A motion-led developer portfolio exploring expressive typography, responsive interface design, and interactive storytelling. It includes a Matter.js-powered technology badge composition, animated sections, and smooth scrolling.
+
+**Stack:** React 19 · Vite · JavaScript · Tailwind CSS v4 · Motion · Matter.js · Lenis
+
+[**Live demo ↗**](https://modern-develop-me.vercel.app/) · [Source code](https://github.com/VishalChoudhary01/Develop-Me)
+
+### 06 · Ramayan Journey Map
+
+An interactive journey experience built around mapped locations, a journey timeline, location details, and visualized route layers.
+
+**Stack:** React 19 · Vite · Tailwind CSS v4 · Motion · MapLibre GL · Three.js
+
+[**Live demo ↗**](https://ramanyan-journey.vercel.app/) · [Source code](https://github.com/VishalChoudhary01/Ramanyan-Current-Map-Journey)
+
+---
+
+## Professional experience
+
+**Associate Software Developer** · Tetr College of Business  
+_February 2026 – May 2026_
+
+- Built responsive Astro and Tailwind CSS interfaces from detailed Figma wireframes across **15+ micro-pages**.
+- Developed **10+ reusable UI components** with Framer Motion and Swiper.js, refining responsive breakpoints and cross-browser behavior with UI/UX teams.
+
+**Frontend Developer Intern** · BI Hub Solution  
+_August 2025 – October 2025_
+
+- Developed **8 React.js modules** from Swagger API specifications and integrated **20+ REST APIs**.
+- Worked on asynchronous state handling and form validation within bi-weekly Agile sprints.
+
+**Software Developer Intern** · Cling Multi Solutions  
+_September 2024 – December 2024_
+
+- Delivered core views for a commercial real-estate platform using the Next.js App Router.
+- Converted **15+ design mockups** into pixel-accurate interfaces with theme tokens and contributed to page-load improvements.
+
+---
+
+## Education
+
+**Master of Computer Applications (MCA), Computer Science**  
+Banaras Hindu University · December 2021 – July 2023
+
+**Bachelor of Computer Applications (BCA), Computer Science**  
+Anugrah Narayan (A.N.) College · September 2017 – December 2020
+
+---
+
+## A few principles I work by
+
+> Good interfaces are not only visually polished. They should be understandable, accessible, responsive, and dependable.
+
+- Build components for reuse without hiding their intent.
+- Treat design accuracy and responsive behavior as part of implementation quality.
+- Use animation to clarify state and create continuity.
+- Consider accessibility and performance throughout development.
+
+---
+
+## Let's connect
+
+I'm interested in frontend engineering opportunities and collaborating on products where thoughtful UI, strong implementation, and a good user experience matter.
+
+<p align="center">
+  <a href="https://vishal-kumar-choudhary-frontend-developer.vercel.app/"><strong>Portfolio</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/vishal-kumar-choudhary-frontend-developer/"><strong>LinkedIn</strong></a>
+  &nbsp; · &nbsp;
+  <a href="mailto:vishal.bhumca21@gmail.com"><strong>Email</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/VishalChoudhary01"><strong>GitHub</strong></a>
+</p>
+
+<div align="center">
+  <sub>Designed with care. Built with intent.</sub>
 </div>
