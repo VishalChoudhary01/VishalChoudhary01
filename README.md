@@ -50,6 +50,9 @@ I care about the details that make a product feel complete: consistent layouts, 
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=javascript,react,nextjs,tailwind,redux,framer,vite,html,css,figma,git,github" alt="JavaScript, React, Next.js, Tailwind CSS, Redux, Framer Motion, Vite, HTML, CSS, Figma, Git and GitHub" />
+  <a href="https://motion.dev/" title="Motion">
+    <img width="48" height="48" src="https://github.com/user-attachments/assets/00d6d1c3-72c4-4c2f-a664-69da13182ffc" alt="Motion logo" />
+  </a>
 </p>
 
 | Area | Technologies |
